@@ -601,9 +601,9 @@ django-oauth-toolkit==3.4.2 \
     --hash=sha256:045682946a954d95ac16f6bf9db8830cb4310d0dc70b808493aa7c9e2f496a37 \
     --hash=sha256:d0106f46e3c49b25a06048483eb1690665b1b728f0909181693af3fbfdb6e83f
     # via -r requirements/runtime.in
-django-otp==1.7.6 \
-    --hash=sha256:2a618765a6f3cae2afd697e94ec41037b479332eec2f3a3b7d89a5f1e3f6210c \
-    --hash=sha256:58d13cdea0a79df8f920771d85edddcfd25edcf2bad7f4c49e60aafe35a9ba6d
+django-otp==1.8.0 \
+    --hash=sha256:03ddda19c90f9e5d4abe11ae0bd58ef1671a05390d8607f92d0c1f3d45c6b723 \
+    --hash=sha256:2c607fc53b017a5879b2099dc5739f9d89cdd966c20ed474ffdaa82a409f3bba
     # via
     #   -r requirements/runtime.in
     #   django-two-factor-auth
