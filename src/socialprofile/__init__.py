@@ -12,7 +12,7 @@ Release logic:
 
 import django
 
-__version__ = "1.24.10"
+__version__ = "1.24.11"
 __license__ = "MIT"
 __title__ = "django-errors"
 
