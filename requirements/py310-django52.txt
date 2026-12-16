@@ -785,9 +785,9 @@ idna==3.22 \
     # via
     #   requests
     #   yarl
-jwcrypto==1.6.3 \
-    --hash=sha256:36c4e1a187a034b7f14172c88970d8c6e0cdbc411eef1adcd6bf289ec2ae7598 \
-    --hash=sha256:a1e7c6bfffc40c57e2994271834eed1ba87184b1c211a1c817a28ecc88b0f569
+jwcrypto==1.6.4 \
+    --hash=sha256:b5d6b9cd00b8642550d3e456120496ec39a9f687e4573be3b97f35683887f07d \
+    --hash=sha256:dfa8f1dba22455603b9edda1ef3c07e0a2ac7e2059b4b8ca05b1830a29b7eb9e
     # via django-oauth-toolkit
 markdown==3.10.3 \
     --hash=sha256:3589362618f743188b4d955b874402bc814f4f83f544dc207719f4baa7d9c45f \
@@ -1392,9 +1392,9 @@ python3-openid==3.2.0 \
     --hash=sha256:33fbf6928f401e0b790151ed2b5290b02545e8775f982485205a066f874aaeaf \
     --hash=sha256:6626f771e0417486701e0b4daff762e7212e820ca5b29fcc0d05f6f8736dfa6b
     # via social-auth-core
-qrcode==8.2 \
-    --hash=sha256:16e64e0716c14960108e85d853062c9e8bba5ca8252c0b4d0231b9df4060ff4f \
-    --hash=sha256:35c3f2a4172b33136ab9f6b3ef1c00260dd2f66f858f24d88418a015f446506c
+qrcode==8.3 \
+    --hash=sha256:9af5188109df722bd6b629bc66753d863f4c14023f4bf6086720b4e0d0a15155 \
+    --hash=sha256:b24d228556684213f7bee0d211a68979d32a052654a5518e35ca7adc1b9a7d10
     # via django-two-factor-auth
 requests==2.34.2 \
     --hash=sha256:2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0 \
@@ -1443,9 +1443,9 @@ typing-extensions==4.16.0 \
     #   jwcrypto
     #   multidict
     #   pyjwt
-urllib3==2.8.0 \
-    --hash=sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3 \
-    --hash=sha256:63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63
+urllib3==2.8.1 \
+    --hash=sha256:12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435 \
+    --hash=sha256:e7d3300530d62cdca7358781619e2d9ec169098e948ec0a2c5bef45b652f6b95
     # via
     #   django-oauth-toolkit
     #   requests
