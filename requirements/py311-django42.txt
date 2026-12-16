@@ -580,9 +580,9 @@ django-crispy-forms==2.5 \
     --hash=sha256:066e72a8f152a1334f1c811cc37740868efe3265e5a218f79079ef89f848c3d8 \
     --hash=sha256:adc99d5901baca09479c53bf536b3909e80a9f2bb299438a223de4c106ebf1f9
     # via -r requirements/runtime.in
-django-errors==2.3.19 \
-    --hash=sha256:2cf894144ace1a3164141ba6a078ae1c3920980c794612ba5fb746448a86561e \
-    --hash=sha256:960cce9e7ddf4ad29bb71f6aeed0ef11a2bdd4964d63d1258b897887e5c06b7b
+django-errors==2.3.20 \
+    --hash=sha256:4c410f3809f989a03c5992bbcfb89808c5979a33d3487c39d14c4c23fa6bacb7 \
+    --hash=sha256:eedb2a992726790ef24a910c08f96a00baed789ecd9cc05037e20f5feb14d1e3
     # via -r requirements/runtime.in
 django-formtools==2.6.1 \
     --hash=sha256:2848516dc66a7acde1cb595d225b30c1b837528948cad32bf0faafc6d8cc7af8 \
@@ -592,9 +592,9 @@ django-image-cropping==1.7 \
     --hash=sha256:429ad2c3ccad5ddeb079fbee24dc1536105b3e9d30beb53d1446fd560da04d5b \
     --hash=sha256:971d1a92c9ef14f1bf95996dd4eeed0a00dbb2221bfa762290d9525696243232
     # via -r requirements/runtime.in
-django-model-mixin==0.3.16 \
-    --hash=sha256:4e2a283ec9c997ccd4004b8d5ab3e460abbc55c44f91752dada2ca620ae6daee \
-    --hash=sha256:d3002cfd106d2ceb204ec6eff458cdb8394f3c1e604979f9ec70c85a2d28cffd
+django-model-mixin==0.3.17 \
+    --hash=sha256:2d3713bcc697d18574ddff92f50f3c88d245d48e6a9972386a4eaba8c1550462 \
+    --hash=sha256:f5beb31e8fbe9e022293f770ec2f92fbcba1e27f92b1ead31649809d3f0d0351
     # via -r requirements/runtime.in
 django-oauth-toolkit==3.4.2 \
     --hash=sha256:045682946a954d95ac16f6bf9db8830cb4310d0dc70b808493aa7c9e2f496a37 \
