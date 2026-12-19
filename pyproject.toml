@@ -121,8 +121,6 @@ where = ["src"]
   "requirements/py313-django52.txt",
   "requirements/py314-django52.txt",
 ]
-[tool.distutils.bdist_wheel]
-universal = false
 
 [tool.flake8]
 max-line-length = 80
