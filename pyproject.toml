@@ -180,6 +180,8 @@ addopts = """\
 # warns on that import; the warning is upstream and is not a test failure.
 filterwarnings = [
     "ignore:pkg_resources is deprecated:UserWarning",
+    # python3-openid 3.2.0 still imports defusedxml.cElementTree.
+    "ignore:defusedxml.cElementTree is deprecated:DeprecationWarning",
 ]
 django_find_project = false
 
