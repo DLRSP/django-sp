@@ -176,6 +176,11 @@ addopts = """\
     --strict-markers
     --ds=tests.settings
     """
+# django-user-sessions 2.0.0 imports pkg_resources at import time. Setuptools
+# warns on that import; the warning is upstream and is not a test failure.
+filterwarnings = [
+    "ignore:pkg_resources is deprecated:UserWarning",
+]
 django_find_project = false
 
 [tool.towncrier]
