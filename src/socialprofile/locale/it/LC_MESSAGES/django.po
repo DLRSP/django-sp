@@ -681,6 +681,11 @@ msgstr "Il tuo profilo è stato aggiornato."
 msgid "Your profile has NOT been updated!"
 msgstr "Il tuo profilo NON è stato aggiornato!"
 
+msgid "This password is too short. It must contain at least %d character."
+msgid_plural "This password is too short. It must contain at least %d characters."
+msgstr[0] "Questa password è troppo corta. Deve contenere almeno %d carattere."
+msgstr[1] "Questa password è troppo corta. Deve contenere almeno %d caratteri."
+
 #~ msgid "Provider edited"
 #~ msgstr "Mod. da Providers"
 
