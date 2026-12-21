@@ -592,9 +592,9 @@ django-image-cropping==1.7 \
     --hash=sha256:429ad2c3ccad5ddeb079fbee24dc1536105b3e9d30beb53d1446fd560da04d5b \
     --hash=sha256:971d1a92c9ef14f1bf95996dd4eeed0a00dbb2221bfa762290d9525696243232
     # via -r requirements/runtime.in
-django-model-mixin==0.3.17 \
-    --hash=sha256:2d3713bcc697d18574ddff92f50f3c88d245d48e6a9972386a4eaba8c1550462 \
-    --hash=sha256:f5beb31e8fbe9e022293f770ec2f92fbcba1e27f92b1ead31649809d3f0d0351
+django-model-mixin==0.3.18 \
+    --hash=sha256:6d59df19ccc5b3cd674dfd3b0fc9edfaf8c0eb4c29defcca5b7070a7fc440e0b \
+    --hash=sha256:a3adf83032503bc8375bf3ccab9a61c5d3b6473e79a562a5d08a751824ba5d4c
     # via -r requirements/runtime.in
 django-oauth-toolkit==3.4.2 \
     --hash=sha256:045682946a954d95ac16f6bf9db8830cb4310d0dc70b808493aa7c9e2f496a37 \
@@ -1060,9 +1060,9 @@ oauthlib==4.0.1 \
     #   django-oauth-toolkit
     #   requests-oauthlib
     #   social-auth-core
-phonenumbers==9.0.45 \
-    --hash=sha256:2bfce602d4256317daedaf54749d09c37dca6013f2d35b6c640b763206f93b80 \
-    --hash=sha256:965de6fdf10f5f6f2278154ad461713204f75e197f9fa8244710c52808a48794
+phonenumbers==9.0.46 \
+    --hash=sha256:8d06606ae07b942d7b0824f22ca07e42e434ab13d3fc72a2ae7f4f577c4f0dfb \
+    --hash=sha256:d136471fcdcffcb335afe2707fbb741cc6e607186ca0e067922714a4ff352b83
     # via -r requirements/runtime.in
 pillow==13.0.0 \
     --hash=sha256:02464da86f561f410e13b061ec37c3068a9cb557a095494157742d07b3c24a27 \
